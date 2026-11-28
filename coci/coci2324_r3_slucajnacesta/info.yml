@@ -1,0 +1,14 @@
+code: coci2324_r3_slucajnacesta
+name: COCI 2023/2024 - Contest 3 - Slucajna Cesta
+source: COCI 2023/2024 - Contest 3
+group: 19 (COCI)
+types: 1 (Chưa phân loại)
+time_limit: 3s
+memory_limit: 512M
+points: 0.01
+partial: true
+public: false
+checker: bridged, testlib, CPP20 (checker.cpp)
+tests: Release v1: coci2324_r3_slucajnacesta.tests.zip
+images: không có
+vnoj_status: Chưa có trang đề

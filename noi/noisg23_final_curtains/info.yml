@@ -1,0 +1,14 @@
+code: noisg23_final_curtains
+name: Singapore NOI 2023 - Finals - Curtains
+source: Singapore NOI 2023 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 1.5s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: noisg23_final_curtains.tests.zip
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test

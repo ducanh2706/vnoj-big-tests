@@ -1,0 +1,14 @@
+code: coci2425_r5_stabloii
+name: COCI 2024/2025 - Contest 5 - Stablo II
+source: COCI 2024/2025 - Contest 5
+group: 19 (COCI)
+types: 1 (Chưa phân loại)
+time_limit: 3.5s
+memory_limit: 512M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: coci2425_r5_stabloii.tests.zip
+images: không có
+vnoj_status: Chưa có trang đề

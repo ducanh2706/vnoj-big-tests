@@ -1,0 +1,14 @@
+code: joi25_ho_miteleferico
+name: JOI 2025 - Final Round - Mi Teleferico
+source: JOI 2025 - Final Round
+group: 9 (Japan OI)
+types: 1 (Chưa phân loại)
+time_limit: 2s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: joi25_ho_miteleferico.tests.zip
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test

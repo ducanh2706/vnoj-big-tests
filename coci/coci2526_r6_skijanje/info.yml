@@ -1,0 +1,14 @@
+code: coci2526_r6_skijanje
+name: COCI 2025/2026 - Contest 6 - Skijanje
+source: COCI 2025/2026 - Contest 6
+group: 19 (COCI)
+types: 1 (Chưa phân loại)
+time_limit: 1s
+memory_limit: 512M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: coci2526_r6_skijanje.tests.zip
+images: không có
+vnoj_status: Chưa có trang đề

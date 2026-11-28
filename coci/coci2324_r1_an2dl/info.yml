@@ -1,0 +1,14 @@
+code: coci2324_r1_an2dl
+name: COCI 2023/2024 - Contest 1 - AN2DL
+source: COCI 2023/2024 - Contest 1
+group: 19 (COCI)
+types: 1 (Chưa phân loại)
+time_limit: 4s
+memory_limit: 512M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: coci2324_r1_an2dl.tests.zip
+images: img/ (1 hình)
+vnoj_status: Chưa có trang đề

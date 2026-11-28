@@ -1,0 +1,107 @@
+archive: tests.zip
+communication:
+  manager:
+    files: [manager.cpp, testlib.h]
+    lang: CPP17
+  type: testlib
+  num_processes: 2
+  signature:
+    entry: stub.cpp
+    header: lemon.h
+test_cases:
+  - points: 10
+    batched:
+      - {in: 001.in}
+      - {in: 002.in}
+      - {in: 003.in}
+      - {in: 004.in}
+      - {in: 005.in}
+      - {in: 006.in}
+      - {in: 007.in}
+      - {in: 008.in}
+      - {in: 009.in}
+      - {in: 010.in}
+      - {in: 011.in}
+      - {in: 012.in}
+      - {in: 013.in}
+      - {in: 014.in}
+      - {in: 015.in}
+      - {in: 016.in}
+      - {in: 017.in}
+      - {in: 018.in}
+      - {in: 019.in}
+      - {in: 020.in}
+      - {in: 021.in}
+      - {in: 022.in}
+      - {in: 023.in}
+      - {in: 024.in}
+      - {in: 025.in}
+      - {in: 026.in}
+      - {in: 027.in}
+      - {in: 028.in}
+      - {in: 029.in}
+      - {in: 030.in}
+  - points: 30
+    batched:
+      - {in: 031.in}
+      - {in: 032.in}
+      - {in: 033.in}
+      - {in: 034.in}
+      - {in: 035.in}
+      - {in: 036.in}
+      - {in: 037.in}
+      - {in: 038.in}
+      - {in: 039.in}
+      - {in: 040.in}
+      - {in: 041.in}
+      - {in: 042.in}
+      - {in: 043.in}
+      - {in: 044.in}
+      - {in: 045.in}
+      - {in: 046.in}
+      - {in: 047.in}
+      - {in: 048.in}
+      - {in: 049.in}
+      - {in: 050.in}
+      - {in: 051.in}
+      - {in: 052.in}
+      - {in: 053.in}
+      - {in: 054.in}
+      - {in: 055.in}
+      - {in: 056.in}
+      - {in: 057.in}
+      - {in: 058.in}
+      - {in: 059.in}
+      - {in: 060.in}
+  - points: 60
+    batched:
+      - {in: 061.in}
+      - {in: 062.in}
+      - {in: 063.in}
+      - {in: 064.in}
+      - {in: 065.in}
+      - {in: 066.in}
+      - {in: 067.in}
+      - {in: 068.in}
+      - {in: 069.in}
+      - {in: 070.in}
+      - {in: 071.in}
+      - {in: 072.in}
+      - {in: 073.in}
+      - {in: 074.in}
+      - {in: 075.in}
+      - {in: 076.in}
+      - {in: 077.in}
+      - {in: 078.in}
+      - {in: 079.in}
+      - {in: 080.in}
+      - {in: 081.in}
+      - {in: 082.in}
+      - {in: 083.in}
+      - {in: 084.in}
+      - {in: 085.in}
+      - {in: 086.in}
+      - {in: 087.in}
+      - {in: 088.in}
+      - {in: 089.in}
+      - {in: 090.in}

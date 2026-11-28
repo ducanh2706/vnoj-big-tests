@@ -1,0 +1,14 @@
+code: noisg25_final_thumper
+name: Singapore NOI 2025 - Finals - Thumper
+source: Singapore NOI 2025 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 1s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: noisg25_final_thumper.tests.zip
+images: images/ (1 hình)
+vnoj_status: Đã có trang đề (ẩn), chưa có test

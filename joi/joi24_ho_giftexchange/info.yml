@@ -1,0 +1,14 @@
+code: joi24_ho_giftexchange
+name: JOI 2024 - Final Round - Gift Exchange
+source: JOI 2024 - Final Round
+group: 9 (Japan OI)
+types: 1 (Chưa phân loại)
+time_limit: 2.5s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: joi24_ho_giftexchange.tests.zip
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test

@@ -1,0 +1,14 @@
+code: noisg24_final_shops
+name: Singapore NOI 2024 - Finals - Shops
+source: Singapore NOI 2024 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 2s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: bridged, testlib, CPP20 (checker.cpp)
+tests: Release v1: noisg24_final_shops.tests.zip
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test

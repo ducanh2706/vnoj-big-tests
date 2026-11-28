@@ -1,0 +1,14 @@
+code: noisg26_final_gemstones
+name: Singapore NOI 2026 - Finals - Gemstones
+source: Singapore NOI 2026 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 2s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: noisg26_final_gemstones.tests.zip
+images: images/ (3 hình)
+vnoj_status: Đã có trang đề (ẩn), chưa có test

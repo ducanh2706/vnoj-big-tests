@@ -1,0 +1,14 @@
+code: noisg22_final_gymbadges
+name: Singapore NOI 2022 - Finals - Gym Badges
+source: Singapore NOI 2022 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 1.5s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: standard
+tests: Release v1: noisg22_final_gymbadges.tests.zip
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test
