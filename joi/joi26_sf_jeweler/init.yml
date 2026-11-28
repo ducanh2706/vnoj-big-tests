@@ -1,0 +1,126 @@
+archive: tests.zip
+test_cases:
+- batched:
+  - {in: 01-01.in, out: 01-01.out}
+  - {in: 01-02.in, out: 01-02.out}
+  - {in: 01-03.in, out: 01-03.out}
+  - {in: 01-04.in, out: 01-04.out}
+  - {in: 01-05.in, out: 01-05.out}
+  - {in: 01-06.in, out: 01-06.out}
+  - {in: 01-07.in, out: 01-07.out}
+  - {in: 01-08.in, out: 01-08.out}
+  - {in: 01-09.in, out: 01-09.out}
+  - {in: 01-10.in, out: 01-10.out}
+  - {in: 01-11.in, out: 01-11.out}
+  - {in: 01-12.in, out: 01-12.out}
+  - {in: sample-01.in, out: sample-01.out}
+  - {in: sample-02.in, out: sample-02.out}
+  - {in: sample-03.in, out: sample-03.out}
+  points: 12
+- batched:
+  - {in: 02-01.in, out: 02-01.out}
+  - {in: 02-02.in, out: 02-02.out}
+  - {in: 02-03.in, out: 02-03.out}
+  - {in: 02-04.in, out: 02-04.out}
+  - {in: 02-05.in, out: 02-05.out}
+  - {in: 02-06.in, out: 02-06.out}
+  - {in: 02-07.in, out: 02-07.out}
+  - {in: 02-08.in, out: 02-08.out}
+  - {in: 02-09.in, out: 02-09.out}
+  - {in: 02-10.in, out: 02-10.out}
+  - {in: 02-11.in, out: 02-11.out}
+  - {in: 02-12.in, out: 02-12.out}
+  points: 17
+- batched:
+  - {in: 03-01.in, out: 03-01.out}
+  - {in: 03-02.in, out: 03-02.out}
+  - {in: 03-03.in, out: 03-03.out}
+  - {in: 03-04.in, out: 03-04.out}
+  - {in: 03-05.in, out: 03-05.out}
+  - {in: 03-06.in, out: 03-06.out}
+  - {in: 03-07.in, out: 03-07.out}
+  - {in: 03-08.in, out: 03-08.out}
+  - {in: 03-09.in, out: 03-09.out}
+  - {in: 03-10.in, out: 03-10.out}
+  - {in: 03-11.in, out: 03-11.out}
+  - {in: 03-12.in, out: 03-12.out}
+  - {in: sample-02.in, out: sample-02.out}
+  points: 21
+- batched:
+  - {in: 04-01.in, out: 04-01.out}
+  - {in: 04-02.in, out: 04-02.out}
+  - {in: 04-03.in, out: 04-03.out}
+  - {in: 04-04.in, out: 04-04.out}
+  - {in: 04-05.in, out: 04-05.out}
+  - {in: 04-06.in, out: 04-06.out}
+  - {in: 04-07.in, out: 04-07.out}
+  - {in: 04-08.in, out: 04-08.out}
+  - {in: 04-09.in, out: 04-09.out}
+  - {in: 04-10.in, out: 04-10.out}
+  - {in: 04-11.in, out: 04-11.out}
+  - {in: 04-12.in, out: 04-12.out}
+  - {in: sample-02.in, out: sample-02.out}
+  points: 23
+- batched:
+  - {in: 01-01.in, out: 01-01.out}
+  - {in: 01-02.in, out: 01-02.out}
+  - {in: 01-03.in, out: 01-03.out}
+  - {in: 01-04.in, out: 01-04.out}
+  - {in: 01-05.in, out: 01-05.out}
+  - {in: 01-06.in, out: 01-06.out}
+  - {in: 01-07.in, out: 01-07.out}
+  - {in: 01-08.in, out: 01-08.out}
+  - {in: 01-09.in, out: 01-09.out}
+  - {in: 01-10.in, out: 01-10.out}
+  - {in: 01-11.in, out: 01-11.out}
+  - {in: 01-12.in, out: 01-12.out}
+  - {in: 02-01.in, out: 02-01.out}
+  - {in: 02-02.in, out: 02-02.out}
+  - {in: 02-03.in, out: 02-03.out}
+  - {in: 02-04.in, out: 02-04.out}
+  - {in: 02-05.in, out: 02-05.out}
+  - {in: 02-06.in, out: 02-06.out}
+  - {in: 02-07.in, out: 02-07.out}
+  - {in: 02-08.in, out: 02-08.out}
+  - {in: 02-09.in, out: 02-09.out}
+  - {in: 02-10.in, out: 02-10.out}
+  - {in: 02-11.in, out: 02-11.out}
+  - {in: 02-12.in, out: 02-12.out}
+  - {in: 03-01.in, out: 03-01.out}
+  - {in: 03-02.in, out: 03-02.out}
+  - {in: 03-03.in, out: 03-03.out}
+  - {in: 03-04.in, out: 03-04.out}
+  - {in: 03-05.in, out: 03-05.out}
+  - {in: 03-06.in, out: 03-06.out}
+  - {in: 03-07.in, out: 03-07.out}
+  - {in: 03-08.in, out: 03-08.out}
+  - {in: 03-09.in, out: 03-09.out}
+  - {in: 03-10.in, out: 03-10.out}
+  - {in: 03-11.in, out: 03-11.out}
+  - {in: 03-12.in, out: 03-12.out}
+  - {in: 04-01.in, out: 04-01.out}
+  - {in: 04-02.in, out: 04-02.out}
+  - {in: 04-03.in, out: 04-03.out}
+  - {in: 04-04.in, out: 04-04.out}
+  - {in: 04-05.in, out: 04-05.out}
+  - {in: 04-06.in, out: 04-06.out}
+  - {in: 04-07.in, out: 04-07.out}
+  - {in: 04-08.in, out: 04-08.out}
+  - {in: 04-09.in, out: 04-09.out}
+  - {in: 04-10.in, out: 04-10.out}
+  - {in: 04-11.in, out: 04-11.out}
+  - {in: 04-12.in, out: 04-12.out}
+  - {in: 05-01.in, out: 05-01.out}
+  - {in: 05-02.in, out: 05-02.out}
+  - {in: 05-03.in, out: 05-03.out}
+  - {in: 05-04.in, out: 05-04.out}
+  - {in: 05-05.in, out: 05-05.out}
+  - {in: 05-06.in, out: 05-06.out}
+  - {in: 05-07.in, out: 05-07.out}
+  - {in: 05-08.in, out: 05-08.out}
+  - {in: 05-09.in, out: 05-09.out}
+  - {in: 05-10.in, out: 05-10.out}
+  - {in: sample-01.in, out: sample-01.out}
+  - {in: sample-02.in, out: sample-02.out}
+  - {in: sample-03.in, out: sample-03.out}
+  points: 27
