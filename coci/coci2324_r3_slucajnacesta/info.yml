@@ -11,4 +11,4 @@ public: false
 checker: bridged, testlib, CPP20 (checker.cpp)
 tests: Release v1: coci2324_r3_slucajnacesta.tests.zip
 images: không có
-vnoj_status: Chưa có trang đề
+vnoj_status: Đã có trang đề (ẩn), chỉ thiếu test

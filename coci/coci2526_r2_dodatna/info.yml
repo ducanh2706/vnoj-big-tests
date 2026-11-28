@@ -11,4 +11,4 @@ public: false
 checker: standard
 tests: Release v1: coci2526_r2_dodatna.tests.zip
 images: không có
-vnoj_status: Chưa có trang đề
+vnoj_status: Đã có trang đề (ẩn), chỉ thiếu test
