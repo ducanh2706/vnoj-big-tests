@@ -2,6 +2,8 @@
 
 Repo này chứa test của 22 bài mà file `tests.zip` lớn hơn 100 MB. Upload qua web oj.vnoi.info bị Cloudflare chặn (lỗi 413), nên cần admin chép thẳng lên server.
 
+Tài liệu bàn giao riêng cho các bài NOI: [noi/BAN-GIAO-NOI.md](noi/BAN-GIAO-NOI.md).
+
 ## Trong repo và trong Release
 
 - `<nguồn>/<code>/init.yml`: cấu hình test của VNOJ cho bài đó.
