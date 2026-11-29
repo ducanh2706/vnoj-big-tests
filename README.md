@@ -99,6 +99,19 @@ Mọi `init.yml` trong repo đã được so với code hiện tại của VNOI-
 - Judge chọn signature grader trước interactive grader (`Problem.grader_class`), vì vậy Toxic Gene phải chạy bằng communication.
 - File test lớn nhất trong repo là 27,6 MB, dưới giới hạn 256 MB mỗi test của judge (`test_size_limit`).
 
+## Lời giải để nộp thử (4 bài giao tiếp)
+
+Lời giải chính thức của NOI, nộp bằng C++17 hoặc C++20 (code không có `main`; judge tự ghép với `stub.cpp` và file `.h`). Đã nộp trên VNOJ ngày 29/11/2026, cả 4 bài 100/100:
+
+| Bài | File | Kết quả trên VNOJ |
+|---|---|---|
+| Toxic Gene | [`noi/noisg23_final_toxic/sol/noisg23_final_toxic.cpp`](noi/noisg23_final_toxic/sol/noisg23_final_toxic.cpp) | 100/100, chậm nhất 0,36 s / 1 s |
+| Toxic Gene 2 | [`noi/noisg24_final_toxic2/sol/noisg24_final_toxic2.cpp`](noi/noisg24_final_toxic2/sol/noisg24_final_toxic2.cpp) | 100/100, chậm nhất 0,03 s / 1 s |
+| Archaeologist | [`noi/noisg21_final_archaeologist/sol/noisg21_final_archaeologist.cpp`](noi/noisg21_final_archaeologist/sol/noisg21_final_archaeologist.cpp) | 100/100 |
+| Lemon | [`noi/noisg26_final_lemon/sol/noisg26_final_lemon.cpp`](noi/noisg26_final_lemon/sol/noisg26_final_lemon.cpp) | 100/100, chậm nhất 5,41 s / 10 s |
+
+Lemon: NOI không có lời giải nào đạt cả 3 subtask, nên file này gộp 3 lời giải chính thức theo subtask (`sol_3`, `sol_16_opt`, `sol_17_opt`), mỗi lời giải một namespace.
+
 ## 4. Thông số chung đã đặt trên VNOJ
 
 Cả 21 bài: tạo từ tài khoản `bedao`, đang ẩn, điểm 0.01, partial bật, loại bài "Chưa phân loại". Nhóm: COCI = 19 (COCI), NOI = 3 (OI Style), JOI = 9 (Japan OI). TL và ML trong hai bảng trên đúng với trang đề hiện tại. Đề trong `statement.md` trùng nội dung đề trên VNOJ (hình đã upload lên VNOJ); repo giữ bản gốc để đối chiếu, admin không cần đăng lại đề.
