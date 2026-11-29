@@ -28,17 +28,20 @@ unzip -l <code>.tests.zip
 
 Mọi bài đều để ẩn, tạo từ tài khoản `bedao`, điểm 0.01, partial bật, loại bài "Chưa phân loại". Nhóm: COCI = 19 (COCI), NOI = 3 (OI Style), JOI = 9 (Japan OI).
 
-**Bài đã có trang đề** (17 bài JOI, NOI và COCI test lớn): chỉ cần test.
+Cả 19 bài trong repo đều đã có trang đề trên VNOJ (ẩn), admin chỉ cần đưa test lên.
+
+**17 bài test lớn** (JOI, NOI, COCI):
 
 1. Đổi tên `<code>.tests.zip` thành `tests.zip`.
 2. Chép `tests.zip`, `init.yml` (và `checker.cpp` nếu có) vào thư mục data của bài trên server.
 3. Mở `/problem/<code>/test_data/init` để xem VNOJ đọc đúng cấu hình.
 
-**Bài chưa có trang đề** (2 bài giao tiếp NOI):
+**2 bài giao tiếp NOI** (Archaeologist, Lemon):
 
-1. Tạo bài tại `/problems/create` theo `info.yml`; dán `statement.md` vào phần đề.
-2. Upload từng hình trong `img/` hoặc `images/` lên VNOJ, rồi thay đường dẫn trong đề bằng link mới (giữ `width`).
-3. Đưa test lên như trên. Với bài giao tiếp, chép mọi file trong thư mục bài vào thư mục data; cách chấm xem ở `noi/BAN-GIAO-NOI.md`.
+1. Chép mọi file trong thư mục bài (trừ `statement.md`, `info.yml`, `MANIFEST.txt`) vào thư mục data; `init.yml` đã khai báo grader communication. Cách chấm xem ở `noi/BAN-GIAO-NOI.md`.
+2. Đề có dòng "Tải trình chấm mẫu tại đây" đang trỏ tới `attachments.zip` (đường dẫn tương đối, chưa tải được). Cần host file `attachments.zip` trong thư mục bài, rồi sửa link trong đề.
+
+`statement.md` và hình vẫn để trong repo làm bản gốc; đề trên VNOJ đã đúng nội dung này.
 
 Chấm điểm: bài JOI và NOI mỗi subtask là một batch, điểm bằng % của subtask; test dùng chung cho nhiều subtask được lặp lại ở mỗi batch. Bài COCI mỗi test 1 điểm, giống các bài COCI đã có trên VNOJ.
 
@@ -66,14 +69,16 @@ Chấm điểm: bài JOI và NOI mỗi subtask là một batch, điểm bằng %
 | [`coci2425_r5_stabloii`](coci/coci2425_r5_stabloii/) | COCI 2024/2025 - Contest 5 - Stablo II | 3.5s | 512M | — | — | Release v1 |
 | [`coci2526_r2_dodatna`](coci/coci2526_r2_dodatna/) | COCI 2025/2026 - Contest 2 - Dodatna | 1s | 512M | — | — | Release v1 |
 
-### Chưa có trang đề (2 bài)
+### Bài giao tiếp NOI, đã có trang đề, chưa có test (2 bài)
 
 | Code | Tên | TL | ML | Checker | Hình | Test |
 |---|---|---|---|---|---|---|
 | [`noisg21_final_archaeologist`](noi/noisg21_final_archaeologist/) | Singapore NOI 2021 - Finals - Archaeologist | 12s | 1024M | communication | 13 | trong thư mục |
-| [`noisg26_final_lemon`](noi/noisg26_final_lemon/) | Singapore NOI 2026 - Finals - Lemon | 5s | 2048M | communication | — | trong thư mục |
+| [`noisg26_final_lemon`](noi/noisg26_final_lemon/) | Singapore NOI 2026 - Finals - Lemon | 5s | 1024M (đề gốc 2048M) | communication | — | trong thư mục |
 
-ML trên VNOJ tối đa 1024M. Lemon cho 2048M trong đề gốc; admin quyết mức ML. Mọi bài khác đã theo đúng ML trong bảng.
+ML trên VNOJ tối đa 1024M. Lemon cho 2048M trong đề gốc, trang đề đang đặt 1024M; admin quyết có nâng không.
+
+Ngoài repo này, 2 bài NOI Toxic Gene (`noisg23_final_toxic`) và Toxic Gene 2 (`noisg24_final_toxic2`) đã có trang đề nhưng chưa có test và cách chấm: máy chấm VNOI không gộp được kiểu chấm có header với kiểu tương tác, cần chuyển sang kiểu communication. Phần này chưa làm xong.
 
 ## Nguồn gốc test
 

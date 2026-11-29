@@ -4,11 +4,11 @@ source: Singapore NOI 2026 - Finals
 group: 3 (OI Style)
 types: 1 (Chưa phân loại)
 time_limit: 5s
-memory_limit: 2048M (VNOJ tối đa 1024M; đề gốc 2048M, admin quyết)
+memory_limit: 1024M trên VNOJ (đề gốc 2048M, admin quyết có nâng không)
 points: 0.01
 partial: true
 public: false
 checker: communication (manager.cpp + stub.cpp, đặt bằng init.yml)
 tests: tests.zip trong thư mục này
 images: không có
-vnoj_status: Chưa có trang đề
+vnoj_status: Đã có trang đề (ẩn), chưa có test; link attachments.zip trong đề cần host
