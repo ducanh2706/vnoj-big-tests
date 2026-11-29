@@ -29,8 +29,8 @@ Với mỗi bài trong bảng dưới:
 
 1. Lấy `release/<code>.tests.zip`, đổi tên thành `tests.zip`.
 2. Lấy `init.yml` (và `checker.cpp` nếu cột "File cần đặt" có) trong thư mục `<nguồn>/<code>/` của repo.
-3. Chép các file đó vào thư mục data của bài `<code>` trên server, tức chỗ VNOJ lưu `tests.zip` và `init.yml` của mọi bài (ví dụ cạnh thư mục của bài `joi23_ho_maze`). Tên file phải giữ đúng như trong bảng.
-4. **Không bấm Save ở trang `/problem/<code>/test_data` sau khi chép**, vì trang đó sinh lại `init.yml` từ dữ liệu của form (đang trống) và sẽ ghi đè file vừa đặt.
+3. Chép các file đó vào thư mục data của bài, tức đường dẫn `<code>/tests.zip`, `<code>/init.yml`, ... trên backend lưu data của bài đó (theo trường `storage` của bài: thư mục `DMOJ_PROBLEM_DATA_ROOT` hoặc S3 khai báo trong `DMOJ_STORAGE_CONFIG_PATH`; xem `judge/utils/problem_data_storage.py`). Đây cũng là chỗ judge đọc data, cạnh thư mục `joi23_ho_maze` chẳng hạn. Tên file phải giữ đúng như trong bảng.
+4. **Không bấm Save ở trang `/problem/<code>/test_data` sau khi chép.** Khi Save, site chạy `ProblemDataCompiler` (`judge/utils/problem_data.py`); form của các bài này không có test nào nên site **xóa** `init.yml` vừa đặt. Trang Test data sẽ vẫn hiện trống: bình thường, vì judge chỉ đọc `init.yml` và file trong thư mục data.
 5. Mở `/problem/<code>/test_data/init`, kiểm tra nội dung khớp với `init.yml` của repo.
 
 Cách chấm điểm:
@@ -87,6 +87,15 @@ Ghi chú từng bài:
 - Toxic Gene 2: batch 1 (10 điểm) đúng hết mới có điểm; batch 2 (90 điểm) được `90 × sqrt(21 / q)` khi dùng q > 21 truy vấn.
 
 Đã kiểm tra trên máy bằng một harness chạy giống `communication.py` (mở FIFO đúng thứ tự judge mở). Toxic Gene: lời giải chính thức AC 35/35; lời giải dùng 572 truy vấn được 2,75 điểm; 6 lời giải sai đều WA đúng lý do (trả sai loại, in ra stdout, không trả lời, crash, ký tự lạ, mẫu quá 300); lời giải lặp vô hạn bị dừng. Toxic Gene 2: lời giải chính thức AC 57/57 (21 truy vấn); lời giải dùng 51 truy vấn được 57,75/90 ở batch 2 và AC ở batch 1; 7 lời giải sai đều WA. Archaeologist và Lemon đã được kiểm tra cùng cách khi làm bàn giao NOI (xem `noi/BAN-GIAO-NOI.md`).
+
+## Đã đối chiếu với mã nguồn VNOJ
+
+Mọi `init.yml` trong repo đã được so với code hiện tại của VNOI-Admin/OJ (`judge/utils/problem_data.py`, cách site tự sinh `init.yml`) và VNOI-Admin/judge-server (`dmoj/problem.py`, `dmoj/graders/communication.py`, `dmoj/contrib/testlib.py`), bản trên nhánh master ngày 26/11/2026:
+
+- Bài thường và bài batch: cùng các khóa site tự sinh (`archive`, `test_cases`, `batched`, `points`, `in`, `out`, `checker: {name, args}`).
+- Bài giao tiếp: các khóa `communication.manager.files` / `lang`, `type: testlib`, `num_processes`, `signature.entry` / `header` đúng như `communication.py` đọc; test chỉ cần `in`. Manager mở FIFO đúng thứ tự judge mở (`m_to_u` rồi `u_to_m`). Exit code và dòng `points X` đúng như `contrib/testlib.py` đọc (X là điểm tuyệt đối, phải nằm trong [0, điểm batch]).
+- Judge chọn signature grader trước interactive grader (`Problem.grader_class`), vì vậy Toxic Gene phải chạy bằng communication.
+- File test lớn nhất trong repo là 27,6 MB, dưới giới hạn 256 MB mỗi test của judge (`test_size_limit`).
 
 ## 4. Thông số chung đã đặt trên VNOJ
 
