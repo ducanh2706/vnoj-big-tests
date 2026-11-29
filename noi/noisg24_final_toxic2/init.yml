@@ -1,0 +1,75 @@
+# init.yml for VNOJ (judge-server dmoj/graders/communication.py). C++ only.
+# Problem data folder: tests.zip, manager.cpp, stub.cpp, toxic.h, testlib.h.
+# Batch points MUST stay 10 / 90: the manager prints absolute points (90 * sqrt(21/q) in batch 2).
+archive: tests.zip
+communication:
+  manager:
+    files: [manager.cpp, testlib.h]
+    lang: CPP17
+  type: testlib
+  num_processes: 1
+  signature:
+    entry: stub.cpp
+    header: toxic.h
+test_cases:
+  - points: 10
+    batched:
+      - {in: 31.in}
+      - {in: 32.in}
+      - {in: 33.in}
+      - {in: 34.in}
+      - {in: 35.in}
+  - points: 90
+    batched:
+      - {in: 01.in}
+      - {in: 02.in}
+      - {in: 03.in}
+      - {in: 04.in}
+      - {in: 05.in}
+      - {in: 06.in}
+      - {in: 07.in}
+      - {in: 08.in}
+      - {in: 09.in}
+      - {in: 10.in}
+      - {in: 11.in}
+      - {in: 12.in}
+      - {in: 13.in}
+      - {in: 14.in}
+      - {in: 15.in}
+      - {in: 16.in}
+      - {in: 17.in}
+      - {in: 18.in}
+      - {in: 19.in}
+      - {in: 20.in}
+      - {in: 21.in}
+      - {in: 22.in}
+      - {in: 23.in}
+      - {in: 24.in}
+      - {in: 25.in}
+      - {in: 26.in}
+      - {in: 27.in}
+      - {in: 28.in}
+      - {in: 29.in}
+      - {in: 30.in}
+      - {in: 31b.in}
+      - {in: 32b.in}
+      - {in: 33b.in}
+      - {in: 34b.in}
+      - {in: 35b.in}
+      - {in: 36.in}
+      - {in: 37.in}
+      - {in: 38.in}
+      - {in: 39.in}
+      - {in: 40.in}
+      - {in: 41.in}
+      - {in: 42.in}
+      - {in: 43.in}
+      - {in: 44.in}
+      - {in: 45.in}
+      - {in: 46.in}
+      - {in: 47.in}
+      - {in: 48.in}
+      - {in: 49.in}
+      - {in: 50.in}
+      - {in: 51.in}
+      - {in: 52.in}

@@ -1,0 +1,14 @@
+code: noisg24_final_toxic2
+name: Singapore NOI 2024 - Finals - Toxic Gene 2
+source: Singapore NOI 2024 - Finals
+group: 3 (OI Style)
+types: 1 (Chưa phân loại)
+time_limit: 1s
+memory_limit: 1024M
+points: 0.01
+partial: true
+public: false
+checker: communication (manager.cpp + stub.cpp + toxic.h, 1 tiến trình thí sinh; đặt bằng init.yml)
+tests: tests.zip trong thư mục này (57 file .in, 2 batch, điểm 10/90)
+images: không có
+vnoj_status: Đã có trang đề (ẩn), chưa có test; link attachments.zip trong đề cần host
