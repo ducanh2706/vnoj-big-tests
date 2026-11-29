@@ -3,7 +3,7 @@ name: Singapore NOI 2026 - Finals - Lemon
 source: Singapore NOI 2026 - Finals
 group: 3 (OI Style)
 types: 1 (Chưa phân loại)
-time_limit: 5s
+time_limit: 10s (đề gốc NOI 5s; nâng vì máy chấm VNOJ chậm hơn, lời giải chính thức chạy 4,2–4,9 s)
 memory_limit: 1024M trên VNOJ (đề gốc 2048M, admin quyết có nâng không)
 points: 0.01
 partial: true

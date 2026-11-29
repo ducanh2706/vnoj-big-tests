@@ -79,11 +79,11 @@ Cách chấm: grader `communication`, kiểu `testlib`. Judge chạy `manager.cp
 | [`noisg21_final_archaeologist`](https://oj.vnoi.info/problem/noisg21_final_archaeologist) | Singapore NOI 2021 - Finals - Archaeologist | 12s | 1024M | 231 test; 5 batch, điểm 6/14/15/18/47 | 4 | `tests.zip`, `init.yml`, `archaeologist.h`, `manager.cpp`, `stub.cpp` |
 | [`noisg23_final_toxic`](https://oj.vnoi.info/problem/noisg23_final_toxic) | Singapore NOI 2023 - Finals - Toxic Gene | 1s | 1024M | 35 test; 1 batch, điểm 100 | 1 | `tests.zip`, `init.yml`, `manager.cpp`, `stub.cpp`, `testlib.h`, `toxic.h` |
 | [`noisg24_final_toxic2`](https://oj.vnoi.info/problem/noisg24_final_toxic2) | Singapore NOI 2024 - Finals - Toxic Gene 2 | 1s | 1024M | 57 test; 2 batch, điểm 10/90 | 1 | `tests.zip`, `init.yml`, `manager.cpp`, `stub.cpp`, `testlib.h`, `toxic.h` |
-| [`noisg26_final_lemon`](https://oj.vnoi.info/problem/noisg26_final_lemon) | Singapore NOI 2026 - Finals - Lemon | 5s | 1024M trên VNOJ (đề gốc 2048M, admin quyết có nâng không) | 90 test; 3 batch, điểm 10/30/60 | 2 | `tests.zip`, `init.yml`, `lemon.h`, `manager.cpp`, `stub.cpp`, `testlib.h` |
+| [`noisg26_final_lemon`](https://oj.vnoi.info/problem/noisg26_final_lemon) | Singapore NOI 2026 - Finals - Lemon | 10s (đề gốc 5s) | 1024M trên VNOJ (đề gốc 2048M, admin quyết có nâng không) | 90 test; 3 batch, điểm 10/30/60 | 2 | `tests.zip`, `init.yml`, `lemon.h`, `manager.cpp`, `stub.cpp`, `testlib.h` |
 
 Ghi chú từng bài:
 
-- **Lemon**: đề gốc cho 2048M; trang đề đang đặt 1024M vì form không nhận số lớn hơn. Admin quyết có nâng lên 2048M không.
+- **Lemon**: TL trên VNOJ đặt 10 s (đề gốc 5 s): lời giải chính thức chạy 4,2–4,9 s mỗi test trên máy chấm VNOJ và bị TLE ở 5 s. Đề gốc cho 2048M; trang đề đang đặt 1024M vì form không nhận số lớn hơn. Admin quyết có nâng lên 2048M không.
 - **Toxic Gene, Toxic Gene 2**: bài gốc là bài tương tác dạng hàm. Judge VNOI chọn signature grader trước interactive grader nên không ghép header với interactor được; vì vậy chuyển sang communication với 1 tiến trình thí sinh. Logic chấm giữ nguyên interactor đã kiểm tra.
 - Toxic Gene: 1 batch 100 điểm, điểm lẻ theo số truy vấn lớn nhất của một lần gọi (công thức trong đề).
 - Toxic Gene 2: batch 1 (10 điểm) đúng hết mới có điểm; batch 2 (90 điểm) được `90 × sqrt(21 / q)` khi dùng q > 21 truy vấn.
